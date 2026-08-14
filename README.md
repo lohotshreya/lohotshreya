@@ -29,5 +29,5 @@ Applying data science workflows within corporate environments to solve functiona
 ## Professional & Academic Context
 
 * **Enterprise Experience:** Currently engaged in corporate technical training and internships within global enterprise IT environments.
-* **Academic Foundation:** Maintaining a strong academic standing (8.82 first-year CGPA baseline) while completing core engineering coursework.
+* **Academic Foundation:** Maintaining a strong academic standing (9.05 second-year GPA) while completing core engineering coursework.
 * **Projects:** All code repositories, database schemas, and dashboard files are organized below. Feel free to explore the code.
