@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 98" width="900" height="98">
+<style>text{font-family:'Fira Code',Consolas,monospace}</style>
+<rect width="900" height="98" rx="14" fill="#0a192f"/>
+<text x="24" y="36" font-size="13" fill="#ccd6f6">Python</text>
+<rect x="180" y="24" width="560" height="14" rx="7" fill="#112240"/>
+<rect x="180" y="24" width="0" height="14" rx="7" fill="#addb67"><animate attributeName="width" from="0" to="400.0" dur="1.2s" begin="0.00s" fill="freeze"/></rect>
+<text x="760" y="36" font-size="13" fill="#8892b0">71.4%</text>
+<text x="24" y="70" font-size="13" fill="#ccd6f6">JavaScript</text>
+<rect x="180" y="58" width="560" height="14" rx="7" fill="#112240"/>
+<rect x="180" y="58" width="0" height="14" rx="7" fill="#57cbff"><animate attributeName="width" from="0" to="160.0" dur="1.2s" begin="0.12s" fill="freeze"/></rect>
+<text x="760" y="70" font-size="13" fill="#8892b0">28.6%</text>
+</svg>
