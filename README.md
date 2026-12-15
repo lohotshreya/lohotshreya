@@ -34,11 +34,20 @@ Third-year B.Tech Data Science student at SPPU, Pune. I like problems where the 
 ## 🔥 Most starred (auto-updated)
 
 <!--START_REPOS-->
+| Project | What it is | Stack | ⭐ |
+|---|---|---|---|
+| [Python-Mini-Projects](https://github.com/lohotshreya/Python-Mini-Projects) | — | Python | 3 |
+| [LexVerify.ai](https://github.com/lohotshreya/LexVerify.ai) | — | Python | 1 |
+| [Lab-Manual](https://github.com/lohotshreya/Lab-Manual) | — | — | 1 |
+| [Descriptive-Analysis](https://github.com/lohotshreya/Descriptive-Analysis) | — | — | 0 |
+| [ETL-Kafka](https://github.com/lohotshreya/ETL-Kafka) | — | Python | 0 |
+| [Computer-Vision](https://github.com/lohotshreya/Computer-Vision) | — | Python | 0 |
 <!--END_REPOS-->
 
 ## ⚡ Recent activity (auto-updated)
 
 <!--START_ACTIVITY-->
+_Quiet lately — building something new._
 <!--END_ACTIVITY-->
 
 ## 🐍 My contribution graph, eaten
@@ -64,6 +73,7 @@ Third-year B.Tech Data Science student at SPPU, Pune. I like problems where the 
 <div align="center">
 
 <!--START_UPDATED-->
+<sub>🤖 auto-refreshed 15 Dec 2026, 10:45 UTC by GitHub Actions</sub>
 <!--END_UPDATED-->
 
 </div>

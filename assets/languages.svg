@@ -1,12 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 98" width="900" height="98">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 234" width="900" height="234">
 <style>text{font-family:'Fira Code',Consolas,monospace}</style>
-<rect width="900" height="98" rx="14" fill="#0a192f"/>
-<text x="24" y="36" font-size="13" fill="#ccd6f6">Python</text>
+<rect width="900" height="234" rx="14" fill="#0a192f"/>
+<text x="24" y="36" font-size="13" fill="#ccd6f6">HTML</text>
 <rect x="180" y="24" width="560" height="14" rx="7" fill="#112240"/>
-<rect x="180" y="24" width="0" height="14" rx="7" fill="#addb67"><animate attributeName="width" from="0" to="400.0" dur="1.2s" begin="0.00s" fill="freeze"/></rect>
-<text x="760" y="36" font-size="13" fill="#8892b0">71.4%</text>
-<text x="24" y="70" font-size="13" fill="#ccd6f6">JavaScript</text>
+<rect x="180" y="24" width="0" height="14" rx="7" fill="#c792ea"><animate attributeName="width" from="0" to="427.3" dur="1.2s" begin="0.00s" fill="freeze"/></rect>
+<text x="760" y="36" font-size="13" fill="#8892b0">76.3%</text>
+<text x="24" y="70" font-size="13" fill="#ccd6f6">Python</text>
 <rect x="180" y="58" width="560" height="14" rx="7" fill="#112240"/>
-<rect x="180" y="58" width="0" height="14" rx="7" fill="#57cbff"><animate attributeName="width" from="0" to="160.0" dur="1.2s" begin="0.12s" fill="freeze"/></rect>
-<text x="760" y="70" font-size="13" fill="#8892b0">28.6%</text>
+<rect x="180" y="58" width="0" height="14" rx="7" fill="#addb67"><animate attributeName="width" from="0" to="118.4" dur="1.2s" begin="0.12s" fill="freeze"/></rect>
+<text x="760" y="70" font-size="13" fill="#8892b0">21.1%</text>
+<text x="24" y="104" font-size="13" fill="#ccd6f6">Java</text>
+<rect x="180" y="92" width="560" height="14" rx="7" fill="#112240"/>
+<rect x="180" y="92" width="0" height="14" rx="7" fill="#89ddff"><animate attributeName="width" from="0" to="5.1" dur="1.2s" begin="0.24s" fill="freeze"/></rect>
+<text x="760" y="104" font-size="13" fill="#8892b0">0.9%</text>
+<text x="24" y="138" font-size="13" fill="#ccd6f6">C</text>
+<rect x="180" y="126" width="560" height="14" rx="7" fill="#112240"/>
+<rect x="180" y="126" width="0" height="14" rx="7" fill="#57cbff"><animate attributeName="width" from="0" to="4.3" dur="1.2s" begin="0.36s" fill="freeze"/></rect>
+<text x="760" y="138" font-size="13" fill="#8892b0">0.8%</text>
+<text x="24" y="172" font-size="13" fill="#ccd6f6">C++</text>
+<rect x="180" y="160" width="560" height="14" rx="7" fill="#112240"/>
+<rect x="180" y="160" width="0" height="14" rx="7" fill="#64ffda"><animate attributeName="width" from="0" to="3.3" dur="1.2s" begin="0.48s" fill="freeze"/></rect>
+<text x="760" y="172" font-size="13" fill="#8892b0">0.6%</text>
+<text x="24" y="206" font-size="13" fill="#ccd6f6">Apex</text>
+<rect x="180" y="194" width="560" height="14" rx="7" fill="#112240"/>
+<rect x="180" y="194" width="0" height="14" rx="7" fill="#f78c6c"><animate attributeName="width" from="0" to="1.5" dur="1.2s" begin="0.60s" fill="freeze"/></rect>
+<text x="760" y="206" font-size="13" fill="#8892b0">0.3%</text>
 </svg>
