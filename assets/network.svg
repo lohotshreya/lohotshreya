@@ -1,64 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280">
 <style>.e{stroke:#64ffda;stroke-opacity:.28;stroke-width:1;stroke-dasharray:4 6;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-100}}.n{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.4)}}.c{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-in-out infinite}text{font-family:'Fira Code',Consolas,monospace}</style>
 <rect width="900" height="280" rx="14" fill="#0a192f"/>
-<line class="e" x1="450" y1="140" x2="448" y2="52"/>
-<line class="e" x1="450" y1="140" x2="617" y2="55"/>
-<line class="e" x1="450" y1="140" x2="735" y2="84"/>
-<line class="e" x1="450" y1="140" x2="791" y2="147"/>
-<line class="e" x1="450" y1="140" x2="734" y2="180"/>
-<line class="e" x1="450" y1="140" x2="606" y2="216"/>
-<line class="e" x1="450" y1="140" x2="460" y2="221"/>
-<line class="e" x1="450" y1="140" x2="277" y2="234"/>
-<line class="e" x1="450" y1="140" x2="151" y2="176"/>
-<line class="e" x1="450" y1="140" x2="132" y2="128"/>
-<line class="e" x1="450" y1="140" x2="164" y2="78"/>
-<line class="e" x1="450" y1="140" x2="282" y2="45"/>
-<line class="e" x1="617" y1="55" x2="735" y2="84"/>
-<line class="e" x1="617" y1="55" x2="734" y2="180"/>
-<line class="e" x1="617" y1="55" x2="606" y2="216"/>
-<line class="e" x1="617" y1="55" x2="132" y2="128"/>
-<line class="e" x1="617" y1="55" x2="164" y2="78"/>
-<line class="e" x1="617" y1="55" x2="282" y2="45"/>
-<line class="e" x1="735" y1="84" x2="734" y2="180"/>
-<line class="e" x1="735" y1="84" x2="606" y2="216"/>
-<line class="e" x1="735" y1="84" x2="132" y2="128"/>
-<line class="e" x1="735" y1="84" x2="164" y2="78"/>
-<line class="e" x1="735" y1="84" x2="282" y2="45"/>
-<line class="e" x1="791" y1="147" x2="460" y2="221"/>
-<line class="e" x1="734" y1="180" x2="606" y2="216"/>
-<line class="e" x1="734" y1="180" x2="132" y2="128"/>
-<line class="e" x1="734" y1="180" x2="164" y2="78"/>
-<line class="e" x1="734" y1="180" x2="282" y2="45"/>
-<line class="e" x1="606" y1="216" x2="132" y2="128"/>
-<line class="e" x1="606" y1="216" x2="164" y2="78"/>
-<line class="e" x1="606" y1="216" x2="282" y2="45"/>
-<line class="e" x1="132" y1="128" x2="164" y2="78"/>
-<line class="e" x1="132" y1="128" x2="282" y2="45"/>
-<line class="e" x1="164" y1="78" x2="282" y2="45"/>
-<circle class="n" style="animation-delay:0.00s" cx="448" cy="52" r="5" fill="#57cbff"/>
-<text x="448" y="71" text-anchor="middle" font-size="11" fill="#8892b0">Descriptive-Analys</text>
-<circle class="n" style="animation-delay:0.25s" cx="617" cy="55" r="5" fill="#addb67"/>
-<text x="617" y="74" text-anchor="middle" font-size="11" fill="#8892b0">ETL-Kafka</text>
-<circle class="n" style="animation-delay:0.50s" cx="735" cy="84" r="5" fill="#addb67"/>
-<text x="735" y="104" text-anchor="middle" font-size="11" fill="#8892b0">Computer-Vision</text>
-<circle class="n" style="animation-delay:0.75s" cx="791" cy="147" r="5" fill="#c792ea"/>
-<text x="791" y="166" text-anchor="middle" font-size="11" fill="#8892b0">lohotshreya.github</text>
-<circle class="n" style="animation-delay:1.00s" cx="734" cy="180" r="5" fill="#addb67"/>
-<text x="734" y="198" text-anchor="middle" font-size="11" fill="#8892b0">Python-for-Beginne</text>
-<circle class="n" style="animation-delay:1.25s" cx="606" cy="216" r="8" fill="#addb67"/>
-<text x="606" y="238" text-anchor="middle" font-size="11" fill="#8892b0">Python-Mini-Projec</text>
-<circle class="n" style="animation-delay:1.50s" cx="460" cy="221" r="5" fill="#c792ea"/>
-<text x="460" y="240" text-anchor="middle" font-size="11" fill="#8892b0">Visualizations</text>
-<circle class="n" style="animation-delay:1.75s" cx="277" cy="234" r="5" fill="#57cbff"/>
-<text x="277" y="253" text-anchor="middle" font-size="11" fill="#8892b0">Tame-Impala-Album-</text>
-<circle class="n" style="animation-delay:2.00s" cx="151" cy="176" r="5" fill="#57cbff"/>
-<text x="151" y="195" text-anchor="middle" font-size="11" fill="#8892b0">LeetCode-Solutions</text>
-<circle class="n" style="animation-delay:2.25s" cx="132" cy="128" r="5" fill="#addb67"/>
-<text x="132" y="147" text-anchor="middle" font-size="11" fill="#8892b0">idempotent-payment</text>
-<circle class="n" style="animation-delay:2.50s" cx="164" cy="78" r="5" fill="#addb67"/>
-<text x="164" y="98" text-anchor="middle" font-size="11" fill="#8892b0">enterprise-data-ob</text>
-<circle class="n" style="animation-delay:2.75s" cx="282" cy="45" r="5" fill="#addb67"/>
-<text x="282" y="64" text-anchor="middle" font-size="11" fill="#8892b0">riskshield-quant</text>
+<line class="e" x1="450" y1="140" x2="442" y2="37"/>
+<line class="e" x1="450" y1="140" x2="613" y2="65"/>
+<line class="e" x1="450" y1="140" x2="738" y2="90"/>
+<line class="e" x1="450" y1="140" x2="779" y2="132"/>
+<line class="e" x1="450" y1="140" x2="747" y2="194"/>
+<line class="e" x1="450" y1="140" x2="613" y2="214"/>
+<line class="e" x1="450" y1="140" x2="441" y2="229"/>
+<line class="e" x1="450" y1="140" x2="295" y2="208"/>
+<line class="e" x1="450" y1="140" x2="156" y2="200"/>
+<line class="e" x1="450" y1="140" x2="107" y2="128"/>
+<line class="e" x1="450" y1="140" x2="176" y2="80"/>
+<line class="e" x1="450" y1="140" x2="285" y2="44"/>
+<line class="e" x1="738" y1="90" x2="779" y2="132"/>
+<line class="e" x1="738" y1="90" x2="613" y2="214"/>
+<line class="e" x1="738" y1="90" x2="441" y2="229"/>
+<line class="e" x1="738" y1="90" x2="176" y2="80"/>
+<line class="e" x1="738" y1="90" x2="285" y2="44"/>
+<line class="e" x1="779" y1="132" x2="613" y2="214"/>
+<line class="e" x1="779" y1="132" x2="441" y2="229"/>
+<line class="e" x1="779" y1="132" x2="176" y2="80"/>
+<line class="e" x1="779" y1="132" x2="285" y2="44"/>
+<line class="e" x1="747" y1="194" x2="295" y2="208"/>
+<line class="e" x1="613" y1="214" x2="441" y2="229"/>
+<line class="e" x1="613" y1="214" x2="176" y2="80"/>
+<line class="e" x1="613" y1="214" x2="285" y2="44"/>
+<line class="e" x1="441" y1="229" x2="176" y2="80"/>
+<line class="e" x1="441" y1="229" x2="285" y2="44"/>
+<line class="e" x1="176" y1="80" x2="285" y2="44"/>
+<circle class="n" style="animation-delay:0.00s" cx="442" cy="37" r="5" fill="#57cbff"/>
+<text x="442" y="56" text-anchor="middle" font-size="11" fill="#8892b0">NLP-Fundamentals</text>
+<circle class="n" style="animation-delay:0.25s" cx="613" cy="65" r="5" fill="#57cbff"/>
+<text x="613" y="84" text-anchor="middle" font-size="11" fill="#8892b0">Descriptive-Analys</text>
+<circle class="n" style="animation-delay:0.50s" cx="738" cy="90" r="5" fill="#addb67"/>
+<text x="738" y="108" text-anchor="middle" font-size="11" fill="#8892b0">ETL-Kafka</text>
+<circle class="n" style="animation-delay:0.75s" cx="779" cy="132" r="5" fill="#addb67"/>
+<text x="779" y="151" text-anchor="middle" font-size="11" fill="#8892b0">Computer-Vision</text>
+<circle class="n" style="animation-delay:1.00s" cx="747" cy="194" r="5" fill="#c792ea"/>
+<text x="747" y="214" text-anchor="middle" font-size="11" fill="#8892b0">lohotshreya.github</text>
+<circle class="n" style="animation-delay:1.25s" cx="613" cy="214" r="5" fill="#addb67"/>
+<text x="613" y="233" text-anchor="middle" font-size="11" fill="#8892b0">Python-for-Beginne</text>
+<circle class="n" style="animation-delay:1.50s" cx="441" cy="229" r="8" fill="#addb67"/>
+<text x="441" y="251" text-anchor="middle" font-size="11" fill="#8892b0">Python-Mini-Projec</text>
+<circle class="n" style="animation-delay:1.75s" cx="295" cy="208" r="5" fill="#c792ea"/>
+<text x="295" y="227" text-anchor="middle" font-size="11" fill="#8892b0">Visualizations</text>
+<circle class="n" style="animation-delay:2.00s" cx="156" cy="200" r="5" fill="#57cbff"/>
+<text x="156" y="219" text-anchor="middle" font-size="11" fill="#8892b0">Tame-Impala-Album-</text>
+<circle class="n" style="animation-delay:2.25s" cx="107" cy="128" r="5" fill="#57cbff"/>
+<text x="107" y="147" text-anchor="middle" font-size="11" fill="#8892b0">LeetCode-Solutions</text>
+<circle class="n" style="animation-delay:2.50s" cx="176" cy="80" r="5" fill="#addb67"/>
+<text x="176" y="100" text-anchor="middle" font-size="11" fill="#8892b0">idempotent-payment</text>
+<circle class="n" style="animation-delay:2.75s" cx="285" cy="44" r="5" fill="#addb67"/>
+<text x="285" y="63" text-anchor="middle" font-size="11" fill="#8892b0">enterprise-data-ob</text>
 <circle class="c" cx="450.0" cy="140.0" r="26" fill="none" stroke="#64ffda" stroke-width="2"/>
 <circle cx="450.0" cy="140.0" r="18" fill="#64ffda"/>
 <text x="450.0" y="144.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0a192f">shreya</text>

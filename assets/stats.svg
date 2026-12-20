@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110">
 <style>text{font-family:'Fira Code',Consolas,monospace}.t{animation:in .8s ease-out both}@keyframes in{from{opacity:0;transform:translateY(8px)}}</style>
 <rect width="900" height="110" rx="14" fill="#0a192f"/>
-<g class="t" style="animation-delay:0.0s"><text x="112.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#64ffda">36</text><text x="112.5" y="84" text-anchor="middle" font-size="13" fill="#8892b0">repos</text></g>
+<g class="t" style="animation-delay:0.0s"><text x="112.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#64ffda">37</text><text x="112.5" y="84" text-anchor="middle" font-size="13" fill="#8892b0">repos</text></g>
 <g class="t" style="animation-delay:0.15s"><text x="337.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#64ffda">5</text><text x="337.5" y="84" text-anchor="middle" font-size="13" fill="#8892b0">stars</text></g>
 <g class="t" style="animation-delay:0.3s"><text x="562.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#64ffda">6</text><text x="562.5" y="84" text-anchor="middle" font-size="13" fill="#8892b0">followers</text></g>
 <g class="t" style="animation-delay:0.44999999999999996s"><text x="787.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#64ffda">0</text><text x="787.5" y="84" text-anchor="middle" font-size="13" fill="#8892b0">forks</text></g>

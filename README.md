@@ -39,9 +39,9 @@ Third-year B.Tech Data Science student at SPPU, Pune. I like problems where the 
 | [Python-Mini-Projects](https://github.com/lohotshreya/Python-Mini-Projects) | — | Python | 3 |
 | [LexVerify.ai](https://github.com/lohotshreya/LexVerify.ai) | — | Python | 1 |
 | [Lab-Manual](https://github.com/lohotshreya/Lab-Manual) | — | — | 1 |
+| [NLP-Fundamentals](https://github.com/lohotshreya/NLP-Fundamentals) | — | — | 0 |
 | [Descriptive-Analysis](https://github.com/lohotshreya/Descriptive-Analysis) | — | — | 0 |
 | [ETL-Kafka](https://github.com/lohotshreya/ETL-Kafka) | — | Python | 0 |
-| [Computer-Vision](https://github.com/lohotshreya/Computer-Vision) | — | Python | 0 |
 <!--END_REPOS-->
 
 ## ⚡ Recent activity (auto-updated)
@@ -73,7 +73,7 @@ _Quiet lately — building something new._
 <div align="center">
 
 <!--START_UPDATED-->
-<sub>🤖 auto-refreshed 20 Dec 2026, 03:13 UTC by GitHub Actions</sub>
+<sub>🤖 auto-refreshed 20 Dec 2026, 11:29 UTC by GitHub Actions</sub>
 <!--END_UPDATED-->
 
 </div>
